@@ -1,0 +1,16 @@
+{
+  "name": "jogo-plataforma",
+  "version": "1.0.0",
+  "description": "Jogo de plataforma 2D com computação gráfica usando Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["game", "graphics", "nodejs"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.6.1"
+  }
+}
